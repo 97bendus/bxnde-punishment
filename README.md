@@ -4,7 +4,7 @@
 
 **Community service with tasks in a zone — rules quiz, service broom, permissions per action, quick chat command, several Discord webhooks.**
 
-![version](https://img.shields.io/badge/version-1.5.1-3b82f6?style=for-the-badge) ![FiveM](https://img.shields.io/badge/FiveM-resource-f97316?style=for-the-badge) ![frameworks](https://img.shields.io/badge/frameworks-QBCore%20%2F%20Qbox%20%2F%20ESX-22c55e?style=for-the-badge) ![languages](https://img.shields.io/badge/languages-15-a855f7?style=for-the-badge) ![config](https://img.shields.io/badge/config-in%20game-0ea5e9?style=for-the-badge)
+![version](https://img.shields.io/badge/version-1.6.0-3b82f6?style=for-the-badge) ![FiveM](https://img.shields.io/badge/FiveM-resource-f97316?style=for-the-badge) ![frameworks](https://img.shields.io/badge/frameworks-QBCore%20%2F%20Qbox%20%2F%20ESX-22c55e?style=for-the-badge) ![languages](https://img.shields.io/badge/languages-15-a855f7?style=for-the-badge) ![config](https://img.shields.io/badge/config-in%20game-0ea5e9?style=for-the-badge)
 
 </div>
 
@@ -206,6 +206,30 @@ These use the item list of your framework (or their own list in the same format)
 | `bxnde-punishment:resetperms` | Server console: reset every permission rule |
 
 Every command name can be changed on the panel.
+
+## Sanction table
+
+With **Values → Sanction table** switched on, the panel gives community service by offense: the
+staff member picks an offense and the amount comes from the table (1st, 2nd or 3rd offense,
+counted from the earlier assignments of the same offense). `limits.maxAssign`, the job limits and
+`limits.maxTotal` still apply: a bigger number in the table is cut to the maximum. With
+**Table only** on, the panel has no typed amount and the quick command gives nothing.
+
+The server downloads the table from the URL of the setting (JSON, every few minutes):
+
+```json
+{
+  "groups": [
+    { "name": "General", "rows": [
+      { "code": "02", "offense": "DM", "first": "200", "second": "275", "third": "350", "note": "" },
+      { "code": "32", "offense": "Real money trading", "first": "PERMA", "second": "PERMA", "third": "PERMA" }
+    ] }
+  ]
+}
+```
+
+A plain list of rows works too. A cell that is not a number (`PERMA`) is shown in the panel, but
+that offense cannot be given as community service.
 
 ## Permissions
 
