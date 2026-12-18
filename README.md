@@ -4,7 +4,7 @@
 
 **Community service with tasks in a zone — rules quiz, service broom, permissions per action, quick chat command, several Discord webhooks.**
 
-![version](https://img.shields.io/badge/version-1.6.0-3b82f6?style=for-the-badge) ![FiveM](https://img.shields.io/badge/FiveM-resource-f97316?style=for-the-badge) ![frameworks](https://img.shields.io/badge/frameworks-QBCore%20%2F%20Qbox%20%2F%20ESX-22c55e?style=for-the-badge) ![languages](https://img.shields.io/badge/languages-15-a855f7?style=for-the-badge) ![config](https://img.shields.io/badge/config-in%20game-0ea5e9?style=for-the-badge)
+![version](https://img.shields.io/badge/version-1.7.0-3b82f6?style=for-the-badge) ![FiveM](https://img.shields.io/badge/FiveM-resource-f97316?style=for-the-badge) ![frameworks](https://img.shields.io/badge/frameworks-QBCore%20%2F%20Qbox%20%2F%20ESX-22c55e?style=for-the-badge) ![languages](https://img.shields.io/badge/languages-15-a855f7?style=for-the-badge) ![config](https://img.shields.io/badge/config-in%20game-0ea5e9?style=for-the-badge)
 
 </div>
 
@@ -19,6 +19,7 @@ Community service: assign, adjust (+/-) and release in game, task spots in a zon
 - **Quick assign from the chat**: `/kozi [id] [amount] [reason]` (name editable, can be switched off)
 - **Adjust** with +/- values: negative takes tasks off (e.g. **-50**), positive adds; quick buttons in the panel
 - **Release**, history, log
+- **History page**: every entry of every player (assignments, changes, releases, tasks, escapes...) with the staff member who did it, search, filters (event, staff member, time) and pages
 - **Permission per action**: settings, panel, quick assign, assign, offline assign, increase, decrease, release, log, acting on themselves. Each rule takes ACE permissions, framework groups and jobs (`police` or `police:2` = grade 2 and up)
 - Assignment limit per job
 - **Several Discord webhooks**, each with its own name, colour and categories (assign, quick assign, adjust, release, complete, ticket, escape, quiz, task, settings saved, security)
@@ -33,7 +34,7 @@ Community service: assign, adjust (+/-) and release in game, task spots in a zon
 - Restrictions during community service: weapons, fighting, vehicles, sprinting
 - Items:
   - **Service broom**: given automatically when the service starts and taken back when it ends; works only with its community service metadata (a shop broom does not count)
-  - **Tools** (passive, the best one works): faster tasks, a multiplier, a chance of one more task
+  - **Tools** (passive, the best one works): faster tasks, a multiplier, a chance of one more task; all of them are taken when the service ends (shop ones too)
   - **Tickets** (used up): negative or positive value (e.g. -50), lower limit and limit per community service
 - Continues after a disconnect, a character switch or a resource restart: the server sends the full state again until the client confirms it, so nobody loses the HUD or walks away
 - HUD in the bxnde look: remaining tasks, progress, done / total / pieces, next piece (green at it), active tool
@@ -230,6 +231,10 @@ The server downloads the table from the URL of the setting (JSON, every few minu
 
 A plain list of rows works too. A cell that is not a number (`PERMA`) is shown in the panel, but
 that offense cannot be given as community service.
+
+Several offenses can be picked for one assignment: their amounts add up (each with its own
+1st / 2nd / 3rd offense) and the sum is cut to the maximum. All of them are written into the reason
+and the `sanction` column of the log (`02,05`).
 
 ## Permissions
 
