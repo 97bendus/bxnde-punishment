@@ -4,7 +4,7 @@
 
 **Community service with tasks in a zone — rules quiz, service broom, permissions per action, quick chat command, several Discord webhooks.**
 
-![version](https://img.shields.io/badge/version-1.7.0-3b82f6?style=for-the-badge) ![FiveM](https://img.shields.io/badge/FiveM-resource-f97316?style=for-the-badge) ![frameworks](https://img.shields.io/badge/frameworks-QBCore%20%2F%20Qbox%20%2F%20ESX-22c55e?style=for-the-badge) ![languages](https://img.shields.io/badge/languages-15-a855f7?style=for-the-badge) ![config](https://img.shields.io/badge/config-in%20game-0ea5e9?style=for-the-badge)
+![version](https://img.shields.io/badge/version-1.8.0-3b82f6?style=for-the-badge) ![FiveM](https://img.shields.io/badge/FiveM-resource-f97316?style=for-the-badge) ![frameworks](https://img.shields.io/badge/frameworks-QBCore%20%2F%20Qbox%20%2F%20ESX-22c55e?style=for-the-badge) ![languages](https://img.shields.io/badge/languages-15-a855f7?style=for-the-badge) ![config](https://img.shields.io/badge/config-in%20game-0ea5e9?style=for-the-badge)
 
 </div>
 
@@ -19,6 +19,7 @@ Community service: assign, adjust (+/-) and release in game, task spots in a zon
 - **Quick assign from the chat**: `/kozi [id] [amount] [reason]` (name editable, can be switched off)
 - **Adjust** with +/- values: negative takes tasks off (e.g. **-50**), positive adds; quick buttons in the panel
 - **Release**, history, log
+- **Discord names** next to the in-game names (players and staff members) in the panel and in the Discord logs, from the Discord names of bxnde-bridge (0.22.0 or newer; /bridgeconfig → General → Discord names)
 - **History page**: every entry of every player (assignments, changes, releases, tasks, escapes...) with the staff member who did it, search, filters (event, staff member, time) and pages
 - **Permission per action**: settings, panel, quick assign, assign, offline assign, increase, decrease, release, log, acting on themselves. Each rule takes ACE permissions, framework groups and jobs (`police` or `police:2` = grade 2 and up)
 - Assignment limit per job
