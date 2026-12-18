@@ -4,7 +4,7 @@
 
 **Community service with tasks in a zone — rules quiz, service broom, permissions per action, quick chat command, several Discord webhooks.**
 
-![version](https://img.shields.io/badge/version-1.4.0-3b82f6?style=for-the-badge) ![FiveM](https://img.shields.io/badge/FiveM-resource-f97316?style=for-the-badge) ![frameworks](https://img.shields.io/badge/frameworks-QBCore%20%2F%20Qbox%20%2F%20ESX-22c55e?style=for-the-badge) ![languages](https://img.shields.io/badge/languages-15-a855f7?style=for-the-badge) ![config](https://img.shields.io/badge/config-in%20game-0ea5e9?style=for-the-badge)
+![version](https://img.shields.io/badge/version-1.5.0-3b82f6?style=for-the-badge) ![FiveM](https://img.shields.io/badge/FiveM-resource-f97316?style=for-the-badge) ![frameworks](https://img.shields.io/badge/frameworks-QBCore%20%2F%20Qbox%20%2F%20ESX-22c55e?style=for-the-badge) ![languages](https://img.shields.io/badge/languages-15-a855f7?style=for-the-badge) ![config](https://img.shields.io/badge/config-in%20game-0ea5e9?style=for-the-badge)
 
 </div>
 
@@ -21,10 +21,11 @@ Community service: assign, adjust (+/-) and release in game, task spots in a zon
 - **Release**, history, log
 - **Permission per action**: settings, panel, quick assign, assign, offline assign, increase, decrease, release, log, acting on themselves. Each rule takes ACE permissions, framework groups and jobs (`police` or `police:2` = grade 2 and up)
 - Assignment limit per job
-- **Several Discord webhooks**, each with its own name, colour and categories (assign, quick assign, adjust, release, complete, ticket, escape, quiz, task, settings saved)
+- **Several Discord webhooks**, each with its own name, colour and categories (assign, quick assign, adjust, release, complete, ticket, escape, quiz, task, settings saved, security)
 - Limits: min / max assignment, lowest (negative) and highest adjustment, max remaining tasks
-- **Realistic tasks**: litter, leaves or weeds are placed around the spot and every piece is picked up, swept or pulled out one by one (prop in hand, animation, progress bar); can be switched to one timed task per spot
-- **Next spot easy to find**: blue blip on the map and minimap, a sound and a green marker / blip / HUD row at the right place; with qs-textui, bxnde-interface or sleepless_interact the spot shows a 3D prompt instead of the marker
+- **Realistic tasks**: litter, leaves and weeds are spread all over the zone (count and spread editable); **every piece is 1 task**: picked up, swept or pulled out (animation, progress bar). A new piece appears somewhere else for every one done
+- **Next piece easy to find**: only one blip, on the nearest piece (blue, green when you are there), a sound and a small marker over the pieces; with qs-textui, bxnde-interface or sleepless_interact each piece shows a 3D prompt instead. The zone blip is off by default
+- **Server side security** (own settings page): per-player session token on every request, rate limit / spam protection, payload checks (size, depth, numbers), unknown trigger detection, server-made pieces (a client cannot send its own), one-time task tokens with server measured time and distance, tasks-per-minute limit, shop distance check. Violations are logged (console + Discord "security" category) and can kick or add penalty tasks
 - **Rules quiz**: every 1-1.5 minutes a question about the server rules; a right answer takes 10 % of the remaining tasks off, a wrong one does nothing (questions, timing and reward editable, 40 default questions in Hungarian and English)
 - **Shop NPC** in the zone: brooms, tickets or any other item for cash or bank money, with the item pictures and what each one does; price, money and space checked by the server
 - **Guide window** when a player gets community service: the spot, the work, the zone penalty, the quiz and the shop explained once per sentence
@@ -35,7 +36,7 @@ Community service: assign, adjust (+/-) and release in game, task spots in a zon
   - **Tools** (passive, the best one works): faster tasks, a multiplier, a chance of one more task
   - **Tickets** (used up): negative or positive value (e.g. -50), lower limit and limit per community service
 - Continues after a disconnect, a character switch or a resource restart: the server sends the full state again until the client confirms it, so nobody loses the HUD or walks away
-- Compact HUD: remaining tasks, progress, task (green at the spot), active tool
+- HUD in the bxnde look: remaining tasks, progress, done / total / pieces, next piece (green at it), active tool
 - 6 layouts, accent colours and a custom logo
 - 15 languages: Hungarian, English, Spanish, German, French, Italian, Portuguese, Polish, Dutch, Turkish, Romanian, Czech, Russian, Swedish, Arabic (missing keys fall back to English)
 
@@ -227,7 +228,7 @@ The `bxnde-punishment.admin` ACE and the server console may always do everything
 ## Customisation
 
 Open files (not escrowed):
-- `server/custom.lua`: hooks (`CanAssign`, `CanAdjust`, `CanUseTicket`, `TaskCredit`, `OnServiceStarted`, `OnServiceEnded`, `OnShopBuy`)
+- `server/custom.lua`: hooks (`CanAssign`, `CanAdjust`, `CanUseTicket`, `TaskCredit`, `OnServiceStarted`, `OnServiceEnded`, `OnShopBuy`, `OnSecurityViolation`)
 - `client/custom.lua`: client hooks
 - `locales/*.json`: texts
 
