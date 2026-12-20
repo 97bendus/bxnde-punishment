@@ -1,5 +1,20 @@
 # Changelog
 
+## [1.10.0] - 2026-12-20
+
+### Added
+- "Buy premium points" button in the shop when it takes premium points. It opens the points page of `bxnde-premium-shop` (2.4.0 or newer).
+
+### Fixed
+- Grass and leaves no longer float: they stand on the ground and lean with the slope.
+- Pieces are only placed when the ground is loaded.
+
+### Files
+- `CHANGELOG.md`, `fxmanifest.lua`
+- `client/modules/nui.lua`, `client/modules/site.lua`
+- `locales/*.json`
+- `web/*`
+
 ## [1.9.0] - 2026-12-20
 
 ### Added
@@ -10,16 +25,40 @@
 - Pages can no longer stay empty when you switch between them very fast.
 - Small windows without a logo do not show the same icon twice in the header.
 
+### Files
+- `CHANGELOG.md`, `README.md`, `fxmanifest.lua`
+- `locales/*.json`
+- `server/custom.lua`
+- `server/modules/settings.lua`, `server/modules/shop.lua`
+- `shared/defaults.lua`
+- `types/punishment.lua`
+- `web/*`
+
 ## [1.8.1] - 2026-12-19
 
 ### Changed
 - Up to 20 Discord webhooks can be added (it was 10).
+
+### Files
+- `CHANGELOG.md`, `fxmanifest.lua`
+- `server/modules/settings.lua`
+- `web/*`
 
 ## [1.8.0] - 2026-12-18
 
 ### Added
 - Discord names next to the in-game names: players and staff members in the history, the assign list, the community services in progress, the overview and the Discord logs. Players can be searched by Discord name too. Needs bxnde-bridge 0.22.0 or newer (without it the names are simply not shown).
 - New column `license` in `bxnde_punishment_log` (added automatically).
+
+### Files
+- `CHANGELOG.md`
+- `fxmanifest.lua`
+- `README.md`
+- `server/modules/admin.lua`
+- `server/modules/database.lua`
+- `server/modules/sentences.lua`
+- `server/modules/webhooks.lua`
+- `web/*`
 
 ## [1.7.0] - 2026-12-18
 
@@ -32,6 +71,20 @@
 - The big panel stayed open when a staff member gave community service to themself.
 - Only the service broom was taken when the service ended: every tool of the tool list (also the ones bought in the shop, e.g. the golden broom) is taken now.
 
+### Files
+- `CHANGELOG.md`
+- `client/modules/nui.lua`
+- `client/modules/service.lua`
+- `fxmanifest.lua`
+- `locales/*.json`
+- `README.md`
+- `server/modules/admin.lua`
+- `server/modules/database.lua`
+- `server/modules/items.lua`
+- `server/modules/sentences.lua`
+- `shared/defaults.lua`
+- `web/*`
+
 ## [1.6.0] - 2026-12-18
 
 ### Added
@@ -42,10 +95,34 @@
 ### Changed
 - With "Table only" on, the panel has no typed amount and the quick command gives nothing.
 
+### Files
+- `CHANGELOG.md`
+- `client/modules/nui.lua`
+- `fxmanifest.lua`
+- `locales/*.json`
+- `README.md`
+- `server/modules/admin.lua`
+- `server/modules/database.lua`
+- `server/modules/sanctions.lua` (new)
+- `server/modules/sentences.lua`
+- `server/modules/settings.lua`
+- `shared/defaults.lua`
+- `types/punishment.lua`
+- `web/*`
+
 ## [1.5.1] - 2026-12-18
 
 ### Changed
 - The security layer is now the shared one of every bxnde script (`server/security.lua`); the Discord log and the penalty tasks of violations stay. New client helper `Callbacks.Emit` for guarded server events.
+
+### Files
+- `CHANGELOG.md`
+- `fxmanifest.lua`
+- `server/modules/webhooks.lua`
+- `server/security.lua`
+- `shared/defaults.lua`
+- `shared/utils.lua`
+- `web/*`
 
 ## [1.5.0] - 2026-12-18
 
@@ -63,10 +140,36 @@
 ### Fixed
 - The shop NPC stands on the ground and comes back when the game removes it.
 
+### Files
+- `CHANGELOG.md`
+- `README.md`
+- `fxmanifest.lua`
+- `shared/defaults.lua`
+- `shared/utils.lua`
+- `server/security.lua`
+- `server/custom.lua`
+- `server/modules/admin.lua`
+- `server/modules/sentences.lua`
+- `server/modules/settings.lua`
+- `server/modules/shop.lua`
+- `server/modules/webhooks.lua`
+- `client/modules/nui.lua`
+- `client/modules/service.lua`
+- `client/modules/shop.lua`
+- `client/modules/site.lua`
+- `client/modules/work.lua`
+- `locales/*.json`
+- `web/*`
+
 ## [1.4.1] - 2026-12-18
 
 ### Fixed
 - Client error at start (`Site` was used before it was loaded), so the community service did not start on the client.
+
+### Files
+- `CHANGELOG.md`
+- `fxmanifest.lua`
+- `client/modules/service.lua`
 
 ## [1.4.0] - 2026-12-18
 
@@ -81,17 +184,47 @@
 - Quiz questions come more often: every 60-90 seconds by default. Servers that still had the 15 default questions and the old timing get the new ones once.
 - The area, the spot blip and the marker are blue now (green at the right place).
 
+### Files
+- `CHANGELOG.md`
+- `README.md`
+- `fxmanifest.lua`
+- `shared/defaults.lua`
+- `types/punishment.lua`
+- `client/modules/nui.lua`
+- `client/modules/service.lua`
+- `client/modules/shop.lua`
+- `client/modules/site.lua`
+- `server/custom.lua`
+- `server/data/quiz.lua`
+- `server/modules/sentences.lua`
+- `server/modules/settings.lua`
+- `server/modules/shop.lua`
+- `locales/*.json`
+- `web/*`
+
 ## [1.3.2] - 2026-12-18
 
 ### Fixed
 - When no task spot is inside the area, no spot is given at all (before, the spots outside the area were still used).
 - Players already serving get a new spot within a few seconds when the spots or the area change in the settings.
 
+### Files
+- `CHANGELOG.md`
+- `fxmanifest.lua`
+- `server/modules/sentences.lua`
+
 ## [1.3.1] - 2026-12-18
 
 ### Fixed
 - Task spots outside the area are no longer given to players. Before, a spot outside the area showed a blip where the player could not work, and walking there counted as leaving the area.
 - The settings show a warning and mark every spot that is outside the area. The server console warns when no spot is inside the area.
+
+### Files
+- `CHANGELOG.md`
+- `fxmanifest.lua`
+- `server/modules/sentences.lua`
+- `locales/*.json`
+- `web/*`
 
 ## [1.3.0] - 2026-12-18
 
@@ -111,6 +244,24 @@
 ### Fixed
 - After a resource restart, a reconnect or a character switch the player on community service got back the HUD, the area check and the restrictions only sometimes (and could walk away). The server now sends the full state again until the client confirms it. Leaving the area in the first seconds after joining only teleports back, without a penalty.
 
+### Files
+- `CHANGELOG.md`
+- `README.md`
+- `fxmanifest.lua`
+- `client/modules/nui.lua`
+- `client/modules/service.lua`
+- `install/*.png` (new)
+- `locales/*.json`
+- `server/data/quiz.lua` (new)
+- `server/modules/admin.lua`
+- `server/modules/items.lua`
+- `server/modules/sentences.lua`
+- `server/modules/settings.lua`
+- `server/modules/webhooks.lua`
+- `shared/defaults.lua`
+- `types/punishment.lua`
+- `web/*`
+
 ## [1.1.0] - 2026-12-17
 
 ### Added
@@ -128,6 +279,22 @@
 
 ### Fixed
 - Closing the settings opened from the community service panel left the panel on the screen without a working mouse cursor.
+
+### Files
+- `CHANGELOG.md`
+- `client/modules/state.lua`
+- `fxmanifest.lua`
+- `locales/en.json`
+- `locales/hu.json`
+- `README.md`
+- `server/modules/admin.lua`
+- `server/modules/api.lua`
+- `server/modules/sentences.lua`
+- `server/modules/settings.lua`
+- `server/modules/webhooks.lua`
+- `shared/defaults.lua`
+- `types/punishment.lua`
+- `web/*`
 
 ## [1.0.0] - 2026-12-17
 
