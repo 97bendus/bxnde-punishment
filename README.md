@@ -4,7 +4,7 @@
 
 **Community service with tasks in a zone — rules quiz, service broom, permissions per action, quick chat command, several Discord webhooks.**
 
-![version](https://img.shields.io/badge/version-1.8.1-3b82f6?style=for-the-badge) ![FiveM](https://img.shields.io/badge/FiveM-resource-f97316?style=for-the-badge) ![frameworks](https://img.shields.io/badge/frameworks-QBCore%20%2F%20Qbox%20%2F%20ESX-22c55e?style=for-the-badge) ![languages](https://img.shields.io/badge/languages-15-a855f7?style=for-the-badge) ![config](https://img.shields.io/badge/config-in%20game-0ea5e9?style=for-the-badge)
+![version](https://img.shields.io/badge/version-1.9.0-3b82f6?style=for-the-badge) ![FiveM](https://img.shields.io/badge/FiveM-resource-f97316?style=for-the-badge) ![frameworks](https://img.shields.io/badge/frameworks-QBCore%20%2F%20Qbox%20%2F%20ESX-22c55e?style=for-the-badge) ![languages](https://img.shields.io/badge/languages-15-a855f7?style=for-the-badge) ![config](https://img.shields.io/badge/config-in%20game-0ea5e9?style=for-the-badge)
 
 </div>
 
@@ -29,7 +29,7 @@ Community service: assign, adjust (+/-) and release in game, task spots in a zon
 - **Next piece easy to find**: only one blip, on the nearest piece (blue, green when you are there), a sound and a small marker over the pieces; with qs-textui, bxnde-interface or sleepless_interact each piece shows a 3D prompt instead. The zone blip is off by default
 - **Server side security** (own settings page): per-player session token on every request, rate limit / spam protection, payload checks (size, depth, numbers), unknown trigger detection, server-made pieces (a client cannot send its own), one-time task tokens with server measured time and distance, tasks-per-minute limit, shop distance check. Violations are logged (console + Discord "security" category) and can kick or add penalty tasks
 - **Rules quiz**: every 1-1.5 minutes a question about the server rules; a right answer takes 10 % of the remaining tasks off, a wrong one does nothing (questions, timing and reward editable, 40 default questions in Hungarian and English)
-- **Shop NPC** in the zone: brooms, tickets or any other item for cash or bank money, with the item pictures and what each one does; price, money and space checked by the server
+- **Shop NPC** in the zone: brooms, tickets or any other item for cash, bank money or the premium points of `bxnde-premium-shop`, with the item pictures and what each one does; price, money and space checked by the server
 - **Guide window** when a player gets community service: the spot, the work, the zone penalty, the quiz and the shop explained once per sentence
 - Zone: leaving it teleports back with a penalty (checked by the server too)
 - Restrictions during community service: weapons, fighting, vehicles, sprinting
