@@ -4,7 +4,7 @@
 
 **Community service with tasks in a zone — rules quiz, service broom, permissions per action, quick chat command, several Discord webhooks.**
 
-![version](https://img.shields.io/badge/version-1.10.0-3b82f6?style=for-the-badge) ![FiveM](https://img.shields.io/badge/FiveM-resource-f97316?style=for-the-badge) ![frameworks](https://img.shields.io/badge/frameworks-QBCore%20%2F%20Qbox%20%2F%20ESX-22c55e?style=for-the-badge) ![languages](https://img.shields.io/badge/languages-15-a855f7?style=for-the-badge) ![config](https://img.shields.io/badge/config-in%20game-0ea5e9?style=for-the-badge)
+![version](https://img.shields.io/badge/version-1.10.1-3b82f6?style=for-the-badge) ![FiveM](https://img.shields.io/badge/FiveM-resource-f97316?style=for-the-badge) ![frameworks](https://img.shields.io/badge/frameworks-QBCore%20%2F%20Qbox%20%2F%20ESX-22c55e?style=for-the-badge) ![languages](https://img.shields.io/badge/languages-15-a855f7?style=for-the-badge) ![config](https://img.shields.io/badge/config-in%20game-0ea5e9?style=for-the-badge)
 
 </div>
 
@@ -44,7 +44,7 @@ Community service: assign, adjust (+/-) and release in game, task spots in a zon
 
 ## Requirements
 - [oxmysql](https://github.com/overextended/oxmysql)
-- bxnde-bridge 0.19.0 or newer
+- bxnde-bridge 0.29.0 or newer
 - A framework: QBCore, Qbox, ESX or qs-core
 - Optional: bxnde-interface (the bxnde look for notifications, menus, key hints...)
 
@@ -52,7 +52,7 @@ Community service: assign, adjust (+/-) and release in game, task spots in a zon
 
 1. **Download** `bxnde-punishment` from the [Cfx.re portal](https://portal.cfx.re/assets/granted-assets) (Granted assets) and unzip it.
 2. **Put the folder** in your resources, for example `resources/[bxnde]/bxnde-punishment`. Keep the folder name `bxnde-punishment`: exports and events use it.
-3. **Install bxnde-bridge** 0.19.0 or newer (free, it connects the script to your framework, inventory, notify...) and [oxmysql](https://github.com/overextended/oxmysql) if you have not yet.
+3. **Install bxnde-bridge** 0.29.0 or newer (free, it connects the script to your framework, inventory, notify...) and [oxmysql](https://github.com/overextended/oxmysql) if you have not yet.
 4. **server.cfg**: start it after oxmysql, your framework, your inventory and bxnde-bridge:
    ```cfg
    ensure oxmysql
