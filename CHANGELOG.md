@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.10.1] - 2026-12-21
+
+### Changed
+- The pieces to collect get a 3D text instead of a GTA marker. Requires bxnde-bridge 0.29.0 or newer.
+- Smoother click animation: it always plays to the end, also when the window or the page changes, and pressed buttons come back softly.
+
+### Files
+- `CHANGELOG.md`, `README.md`, `fxmanifest.lua`
+- `client/modules/service.lua`
+- `locales/en.json`, `locales/hu.json`
+- `web/*`
+
 ## [1.10.0] - 2026-12-20
 
 ### Added
